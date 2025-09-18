@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+dist/
+build/
+*.log
+*.swp
+*.swo
+*.tmp
+.env
+.env.*
+.idea/
+.vscode/
+*.local
